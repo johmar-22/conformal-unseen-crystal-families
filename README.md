@@ -3,7 +3,7 @@
 Code, decision-rule files, result files and figures for
 
 > Johaimen M. Omar and Muhammed Tan, "Conformal prediction intervals can fail for materials in unseen space
-> groups: mechanism, detection and few-shot recalibration", submitted to *Journal of Physics: Materials*.
+> groups: mechanism, detection and few-shot recalibration".
 
 Archived release: [10.5281/zenodo.25696316](https://doi.org/10.5281/zenodo.25696316) (version v1.0).
 
