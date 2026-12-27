@@ -16,9 +16,16 @@
 | `cpaudit_v7` | `dada94b09401` | `7592438363ca` | `43ee6e98c5ad` | setup7, tune7, fit7, report7 | `phase07_v1` |
 | `cpaudit_v8` | `7a34ff48d3fa` | `a9da138d3a43` | `f260c5e34f8d` | setup8, scores8, fewshot8, hjplus8, report8 | `phase08_v1` |
 | `cpaudit_v81` | `3ee8caa43310` | `a0fecee49ab4` | `c51dede456d0` | posthoc8 | `phase08_v1/posthoc` |
-| `cpaudit_v9` | `87bdc334d896` | `e639cc476ce9` | `48bd48cdd2f1` | figures9 | `figures/` |
+| `cpaudit_v9` | `87bdc334d896` | `e639cc476ce9` | `48bd48cdd2f1` | figures9 | `paper_figures_v5` (superseded; renders stored in `figures/` up to commit 401cc7d) |
+| `cpaudit_v10` | `54c6dedde079` | `de34551696e3` | `8855ba813c7d` | figures10, sitables10 | `si_tables_v10`; `paper_figures_v6` (superseded, not stored) |
+| `cpaudit_v101` | `84388fbabca8` | `e68d54e2f467` | `9090079fbc5e` | figures101 | `paper_figures_v7` (figures of the first manuscript version; not stored) |
+| `cpaudit_v102` | `fe906135509e` | `45c84886436c` | `fdb6c4315c48` | figures102 | `paper_figures_v8` (copies under the paper's numbers in `figures/`) |
 
 Full SHA-256 values are in `MANIFEST.sha256`.
+
+`cpaudit_v10`, `cpaudit_v101` and `cpaudit_v102` record no decision rule; their manifests (`results/si_tables_v10/SITABLES10_MANIFEST.json`, `results/paper_figures_v8/FIGURES102_MANIFEST.json`) list the SHA-256 of every input file.
+
+**README files.** The `README.md` in each unpacked folder `code/cpaudit_vN/` was rewritten as documentation for release v1.0. The README inside each zip in `code/bundles/` is the original working note and was not changed, so the zips stay byte-identical to the files that were run. A README is not part of the code hash, which covers `cpaudit/*.py` only.
 
 ## Decision-rule files
 

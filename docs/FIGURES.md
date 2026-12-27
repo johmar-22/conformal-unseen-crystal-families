@@ -1,23 +1,42 @@
 # Figures
 
-File numbers follow the drawing code; the paper numbers figures in order of citation.
+The figures of the paper are `results/paper_figures_v8/`, drawn by `code/cpaudit_v102` (step `figures102`) from
+the files in `results/`. Its input list, with the SHA-256 of every file read, is
+`results/paper_figures_v8/FIGURES102_MANIFEST.json`. `figures/` holds the same files under the paper's numbers.
 
-| File | Paper |
-|:--|:--|
-| `figures/fig1_study_design.(pdf, png, svg)` | Figure 1 |
-| `figures/fig2_regimeA_in_distribution.(pdf, png, svg)` | Figure 2 |
-| `figures/fig3_regimeB_unseen_lattice.(pdf, png, svg)` | Figure 3 |
-| `figures/fig4_mechanism.(pdf, png, svg)` | Figure 4 |
-| `figures/fig7_jarvis_unseen_groups.(pdf, png, svg)` | Figure 5 |
-| `figures/fig5_failure_detection.(pdf, png, svg)` | Figure 6 |
-| `figures/fig6_fewshot_nomad.(pdf, png, svg)` | Figure 7 |
-| `figures/fig8_jarvis_fewshot.(pdf, png, svg)` | Figure 8 |
-| `figures/figS1_calibration_tail.(pdf, png, svg)` | Figure S1 |
-| `figures/figS2_transfer_formation.(pdf, png, svg)` | Figure S2 |
-| `figures/figS3_detection_auroc_matrix.(pdf, png, svg)` | Figure S3 |
-| `figures/figS4_lattice_level_detection.(pdf, png, svg)` | Figure S4 |
-| `figures/figS5_subfamily_and_training.(pdf, png, svg)` | Figure S5 |
-| `figures/figS6_jarvis_fewshot_per_group.(pdf, png, svg)` | Figure S6 |
-| `figures/figS7_hjplus_vs_cvplus.(pdf, png, svg)` | Figure S7 |
+| Paper | `figures/` | `results/paper_figures_v8/` (name used by the drawing code) |
+|:--|:--|:--|
+| Figure 1 | `Figure_1.(pdf, png, svg)` | `fig1_study_design` |
+| Figure 2 | `Figure_2.(pdf, png, svg)` | `fig2_regimeA_in_distribution` |
+| Figure 3 | `Figure_3.(pdf, png, svg)` | `fig3_regimeB_unseen_lattice` |
+| Figure 4 | `Figure_4.(pdf, png, svg)` | `fig4_mechanism` |
+| Figure 5 | `Figure_5.(pdf, png, svg)` | `fig7_jarvis_unseen_groups` |
+| Figure 6 | `Figure_6.(pdf, png, svg)` | `fig5_failure_detection` |
+| Figure 7 | `Figure_7.(pdf, png, svg)` | `fig6_fewshot_nomad` |
+| Figure 8 | `Figure_8.(pdf, png, svg)` | `fig8_jarvis_fewshot` |
+| Figure S1 | `Figure_S1.(pdf, png, svg)` | `figS1_calibration_tail` |
+| Figure S2 | `Figure_S2.(pdf, png, svg)` | `figS2_transfer_formation` |
+| Figure S3 | `Figure_S3.(pdf, png, svg)` | `figS3_detection_auroc_matrix` |
+| Figure S4 | `Figure_S4.(pdf, png, svg)` | `figS4_lattice_level_detection` |
+| Figure S5 | `Figure_S5.(pdf, png, svg)` | `figS5_subfamily_and_training` |
+| Figure S6 | `Figure_S6.(pdf, png, svg)` | `figS6_jarvis_fewshot_per_group` |
+| Figure S7 | `Figure_S7.(pdf, png, svg)` | `figS7_hjplus_vs_cvplus` |
 
-Figure 1 is the render saved in Colab on 2026-11-19 at 16:33:54 UTC by `cpaudit_v9` (`figures9 --only fig1`); its input list is `figures/fig1_FIGURES9_PARTIAL.json`. All other figures were drawn by the same bundle from the same result files when this repository was assembled; their input list is `figures/FIGURES9_MANIFEST.json` (which also records a fresh Figure 1 that is not stored). Every listed input except NOMAD `train.csv` is in `results/` with an identical SHA-256.
+The drawing code numbers figures by the order in which they were designed; the paper numbers them in order of
+citation. The code names `fig3_regimeB_unseen_lattice` and `figS4_lattice_level_detection` keep the word "lattice"
+of the code; the figures themselves say "space group".
+
+## How the figures were made
+
+1. `cpaudit_v9` (`figures9`) holds the drawing code.
+2. `cpaudit_v10` (`figures10`) draws with that code and data and corrects 58 labels after drawing ("lattice" to
+   "space group" and others; listed in its README).
+3. `cpaudit_v101` (`figures101`) adds a check that every point label lies inside its axes; it moved three labels in
+   Figure 6f.
+4. `cpaudit_v102` (`figures102`) writes every figure text in American spelling (Figures 4, 7, 8, S5, S6), names
+   the dataset JARVIS-DFT in the title of Figure 6f, and draws the unbounded cells of Figure 3 (group-level
+   column) like cells without a value. Figures 1, 2, 5, S1, S2, S3, S4 and S7 are pixel-identical to step 3.
+
+`python tools/render_figures.py --out <empty folder>` repeats step 4 from `results/`. With matplotlib 3.10 the PNG
+files are pixel-identical to `results/paper_figures_v8/`. Earlier renders by `cpaudit_v9` were stored in
+`figures/` up to commit 401cc7d.

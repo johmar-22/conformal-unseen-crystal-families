@@ -1,7 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this code or these results, please cite the paper."
-title: "Conformal prediction intervals for materials in unseen crystal families: failure, detection and few-shot recalibration: code and results"
+message: "If you use this code or these results, please cite the paper and this archive."
+title: "Code and results for: Conformal prediction intervals can fail for materials in unseen space groups: mechanism, detection and few-shot recalibration"
 type: software
+version: "1.0"
+doi: "10.5281/zenodo.25696316"
 authors:
   - family-names: "Omar"
     given-names: "Johaimen M."
@@ -9,6 +11,6 @@ authors:
     given-names: "Muhammed"
 repository-code: "https://github.com/johmar-22/conformal-unseen-crystal-families"
 license: MIT
-date-released: "2026-11-24"
+date-released: "Y2026-12-28"
 keywords: [conformal prediction, uncertainty quantification, materials informatics,
            distribution shift, NOMAD 2018, JARVIS-DFT]
