@@ -3,7 +3,6 @@ message: "If you use this code or these results, please cite the paper and this 
 title: "Code and results for: Conformal prediction intervals can fail for materials in unseen space groups: mechanism, detection and few-shot recalibration"
 type: software
 version: "1.0"
-doi: "10.5281/zenodo.25696316"
 authors:
   - family-names: "Omar"
     given-names: "Johaimen M."

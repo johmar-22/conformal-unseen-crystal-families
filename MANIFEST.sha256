@@ -1,8 +1,8 @@
 # sha256  bytes  path   (this file excluded)
 8c1127cf5969e3f5e0d23b238488aa15e2adc15748ba5fb0b55885469e74782d           265  .gitignore
-bdcc27db8e559aa3be10161f99db28089ae527e369f67a5f31434b0cd163d3a5           707  CITATION.cff
+16b4c5f150fcced1a53e964d1a772920573ea38d80a2d8496b8e82fb8a741729           676  CITATION.cff
 e4fae4fb153efe404b854f18d606dff0dd9810706048354a01c44f413c7365b9          1498  LICENSE
-33d0977c874adf87d2cdf9205c5ac21c87195dc2996e9b390f2da7e2a92ecc66          8493  README.md
+f437b76de0cb87753a50b93354911932e66d9612a16a0e5f264fad3460f32795          8311  README.md
 dc343e1e4ef0c632d4b6514fb0195eb5add354687bf4f9a4111f99ad4fdb81ef          3634  code/bundles/cpaudit_run_v1.py
 de34551696e354d7eaf2a6f16a0e2647fcb8ff827c1b2636ab2dabef09f3db60          5281  code/bundles/cpaudit_run_v10.py
 e68d54e2f46788a2527c6a896c5fcffac26410f362e744b2f2d468e86a9bfa15          5275  code/bundles/cpaudit_run_v101.py

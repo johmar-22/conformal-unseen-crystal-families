@@ -5,8 +5,6 @@ Code, decision-rule files, result files and figures for
 > Johaimen M. Omar and Muhammed Tan, "Conformal prediction intervals can fail for materials in unseen space
 > groups: mechanism, detection and few-shot recalibration".
 
-Archived release: [10.5281/zenodo.25696316](https://doi.org/10.5281/zenodo.25696316) (version v1.0).
-
 The study asks whether conformal prediction intervals still cover materials from space groups that are absent
 from training. It uses NOMAD 2018 ((Al,Ga,In)₂O₃, six space groups) and JARVIS-DFT (59 space groups with at least
 200 entries), with LightGBM models of the formation energy and the band gap.
@@ -36,7 +34,7 @@ The third-party data are not redistributed here. `tools/fetch_inputs.py` downloa
 * JARVIS-DFT (Choudhary et al., npj Comput. Mater. 6, 173, 2020): release `jdft_3d-9-24-2025.json` from figshare
   (file 64391379), the release that jarvis-tools loads as `dft_3d`.
 
-Two large derived inputs are attached to the GitHub release v1.0 and included in the Zenodo record (see
+Two large derived inputs are attached to the GitHub release v1.0 (see
 `docs/DATA.md`): `soap_features_corrected_v2.npz` (NOMAD SOAP features, 2,400 x 23,976) and `features_v1.npz`
 (JARVIS-DFT features, 81,884 x 270). The JARVIS-DFT features are needed to rerun the JARVIS-DFT models exactly,
 because recomputing them gives small floating-point differences across platforms, and the code refuses inputs
