@@ -3,7 +3,7 @@
 Code, decision-rule files, result files and figures for
 
 > Johaimen M. Omar and Muhammed Tan, "Conformal prediction intervals can fail for materials in unseen space
-> groups: mechanism, detection and few-shot recalibration".
+> groups: mechanism, detection, and few-shot recalibration".
 
 The study asks whether conformal prediction intervals still cover materials from space groups that are absent
 from training. It uses NOMAD 2018 ((Al,Ga,In)₂O₃, six space groups) and JARVIS-DFT (59 space groups with at least
